@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=, initial-scale=1.0">
+  <title>Profile</title>
+</head>
+<style>
+  .background {
+    background: linear-gradient(-10deg,white,white, #2480dc) ;
+  }
+  #body1{
+      margin: 0;
+      padding: 0;
+      /* background-color: #fbfcfe; */
+      font-family: Segoe UI, sans-serif;
+      color: white;
+    }
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 60px;
+    }
+
+    .logo {
+      font-weight: bold;
+      font-size: 20px;
+    }
+
+    .logo span {
+      color: white;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 30px;
+      align-items: center;
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      font-size: 16px;
+      opacity: 0.9;
+    }
+    .nav-btn {
+      /* background-color: #0d47a1; */
+      color: aliceblue;
+      padding: 8px 16px;
+      border-radius: 20px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+ button:hover {
+        background-color: white;
+    }
+  .hero {
+    display: flex;
+    justify-content: space-between;
+    padding: 80px;
+    align-items: center;
+  }
+
+  .text-content h1 {
+    /* width: 50%; */
+    /* font-weight: bold; */
+    font-size: 80px;
+  }
+
+  .cta-buttons button {
+    margin-right: 15px;
+    padding: 12px 24px;
+    border: solid;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+  }
+
+  .one {
+    background-color: transparent;
+    color: white;
+    border: 2px solid white;
+  }
+
+  .two {
+    background-color: transparent;
+    border: 2px solid white;
+    color: white;
+  }
+
+  .profile-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 5px;
+  }
+
+  .profile {
+    position: relative;
+    margin-bottom: 20px;
+    width: 50%;
+    height: 50%;
+  }
+
+  .profile img {
+
+    border-radius: 15px;
+    width: 50%;
+    height: 50%;
+  }
+
+  .chat-bubble {
+    position: absolute;
+    bottom: -30px;
+    left: 10px;
+    background-color: white;
+    color: #0d47a1;
+    padding: 5px;
+    border-radius: 10px;
+    font-size: 14px;
+  }
+
+.instant h1 {
+    text-align: center;
+    color: black;  
+}
+.instant p{
+    text-align: center;
+    color: black;
+}
+.instant image{
+    padding: 50px;
+    margin-left: 40px;
+}
+/* Hero Section */
+  .hero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px;
+    gap: 50px;
+  }
+
+  .hero-left img {
+    width: 500px;
+    border-radius: 12px;
+    object-fit: cover;
+  }
+
+  .hero-right {
+    max-width: 500px;
+  }
+
+  .hero-right h1 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+  }
+
+  .hero-right p {
+    font-size: 1.2rem;
+    color: black;
+    margin-bottom: 25px;
+    text-align: center;
+  }
+
+  .buttons {
+    margin-bottom: 20px;
+  }
+
+  .btn {
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 40px;
+    font-size: 1rem;
+    margin-right: 10px;
+    display: inline-block;
+  }
+
+  .one {
+    background: #2c5eff;
+    color: #fff;
+  }
+
+  .two {
+
+    color: #fff;
+    background: #2c5eff;
+  }
+
+  button:hover {
+    background-color: white;
+  }
+
+  .rating {
+    font-size: 1rem;
+    color: black;
+    margin-top: 10px;
+  }
+
+  .rating strong {
+    color: #000;
+  }
+
+  /* Footer */
+  .footer {
+    display: flex;
+    gap: 10px;
+    /* padding: 2rem 1rem; */
+    /* background: rgb(229, 229, 237); */
+    /* margin-top: 50px 60px;
+    justify-content: space-between;
+    color: black; */
+  }
+  .footer h3 {
+    width: 138;
+    color: #0198FA;
+    opacity: 1;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    font-style: bold;
+    text-align: left;
+    margin-left:160px;
+    margin-top: 300px;
+    /* font-size: 1.6rem;
+    margin-bottom: 10px; */
+  }
+  footer h5{
+    width: 150ox;
+    color: black;
+    opacity: 1;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    font-style: normal;
+    margin-right: -293px;
+    margin-top: 350px;
+    padding: 10px;
+  }
+  .footer-1,.footer-2,.footer-3{
+    text-align: left;
+    padding: 10px;
+    margin-top: 320px;
+    margin-left: 175px;
+  }
+.copyright{
+  padding:10px;
+  margin-bottom: -1220px;
+  margin-left: 1000px;
+}
+
+</style>
+
+
+<body>
+  <div class="background">
+  <div id="body1">
+  <div class="navbar">
+    <div class="logo">Just<span>Chat</span></div>
+    <div class="nav-links">
+      <a href="#">Product</a>
+      <a href="#">Services</a>
+      <a href="#">Contact</a>
+      <a href="#">Log In</a>
+      <a href="#" class="nav-btn">Try for Free</a>
+    </div>
+  </div>
+
+  <div class="hero">
+    <div class="text-content">
+      <h1> Have your <br> best call</h1>
+      <p>Fast, easy & unlimited conference call services.</p>
+      <div class="cta-buttons">
+        <button class="one">Try it Free</button>
+        <button class="two">Get a Demo</button>
+      </div>
+    </div>
+    <div class="profile-container">
+      <div class="profile">
+        <img src="girl 2.png">
+        <img src="message2.png" alt="">
+        <!-- <div class="chat-bubble">Hi Babe, How are you?</div> -->
+      </div>
+      <div class="profile img">
+        <img src="message 3.png" alt="">
+        <img src="girl 1(2).png">
+        <!-- <div class="chat-bubble">yes i'm on it.</div> -->
+      </div>
+    </div>
+    </div>
+    </div>
+<div class="instant">
+      <h1>Instant Conference Call</h1>
+      <br><br>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut non orci ut leo cursus <br> eleifend eget eget arcu. Nam faucibus risus efficitur tortor placerat interdum.<br> Pellentesque sodales euismod bibendum. Ut mollis egestas ex, venenatis <br>tristique justo. Donec massa turpis, sagittis.<br></p>
+      <img src="chat box.png">
+    </div>
+ <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-left">
+      <img src="picfoot.png" alt="People chatting in a cafe">
+    </div>
+    <div class="hero-right">
+      <h1>Perfect Solution <br> for Small <br> Businesses</h1>
+      <p>Pricing plans that fit like a glove.</p>
+      <div class="buttons">
+        <a href="#" class="btn one">Try it Free</a>
+        <a href="#" class="btn two">Get a Demo</a>
+      </div>
+      <div class="rating">
+        ⭐⭐⭐⭐⭐ <span><strong>3.6 million</strong> calls completed<br>with a 96.8% 5 star rating</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+ 
+    <div class="footer">
+    <div class="footer-section">
+      <h3>Just<span style="font-weight: 200;">Chat</span></h3>
+      <h5>The last team chat you will ever need.</h5>
+    </div>
+    <div class="footer-1">
+      <h4>Help</h4>
+      <ul>
+        <li>Support</li>
+        <li>Knowledgebase</li>
+        <li>Tutorials</li>
+      </ul>
+    </div>
+    <div class="footer-2">
+      <h4>Features</h4>
+      <ul>
+        <li>Screen </li>
+        <li>iOS & Android Apps</li>
+        <li>File Sharing</li>
+        <li>User Management</li>
+      </ul>
+    </div>
+    <div class="footer-3">
+      <h4>Contact</h4>
+      <p>info@justchat.com</p>
+      <p>1-800-200-300</p>
+      <p>3500 Deer Creek Rd,
+        <br> Palo Alto, CA
+      </p>
+    </div>
+   </div>
+
+  <br><br>
+  <br><br>
+
+  <div id="copyright">
+    © Copyright JustChatt Inc.
+  </div>
+ 
+  <br><br>
+
+
+
+
+</body>
+</html>
